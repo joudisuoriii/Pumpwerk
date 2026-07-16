@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-16T07:20:00Z",
+  "_captured_run_id": "r_0fe510b10db0435bb0422b995932901d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.prod_outliers (20 rows, 17 columns).",
+    "NOTE: Table segment_spend created.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

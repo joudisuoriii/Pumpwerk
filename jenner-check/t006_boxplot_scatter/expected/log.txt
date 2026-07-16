@@ -1,0 +1,61 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.production
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote work.production (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.customers
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote work.customers (15 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.production_clean
+
+
+NOTE: Read 20 rows from work.production.
+NOTE: Wrote work.production_clean (20 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.customers_clean
+
+
+NOTE: Read 15 rows from work.customers.
+NOTE: Wrote work.customers_clean (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset stats_output has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA work.prod_outliers
+
+
+NOTE: Read 20 rows from work.production_clean.
+NOTE: Wrote work.prod_outliers (20 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table segment_spend created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SGPLOT data=segment_spend
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=work.prod_outliers
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC SGPLOT data=work.prod_outliers
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg

@@ -1,0 +1,63 @@
+
+                                                 The FASTCLUS Procedure                                                 
+                                    Replace=FULL  Radius=0  Maxclusters=3  Maxiter=1                                    
+
+                                                    Cluster Summary                                                     
+
+Cluster     Frequency        RMS Std   Maximum Distance        Nearest       Centroid
+                           Deviation          from Seed        Cluster       Distance
+--------------------------------------------------------------------------------
+1                  11         0.7677             1.8156              3         1.7515
+2                   7         0.6110             1.3302              1         2.2407
+3                  12         0.7651             1.6817              1         1.7515
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+------------------------------------------------------------
+TotalSpend         1.0000       0.6733       0.5467       1.2060
+Frequency          1.0000       0.8707       0.2419       0.3192
+DaysSinceLastPurchase       1.0000       0.6386       0.5922       1.4519
+
+Overall R-Squared: 0.497492
+Pseudo F Statistic: 13.3652
+
+                                                     Cluster Means                                                      
+
+Cluster        TotalSpend      Frequency DaysSinceLastPurchase
+-------------------------------------------------------
+1                  0.5893         0.0165         0.7799
+2                  0.6428        -0.8867        -1.2699
+3                 -0.9151         0.5021         0.0258
+
+                                            Customer Cluster Characteristics
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : TOTALSPEND
+
+        CLUSTER           N Obs           Mean        Std Dev        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        1                    11      0.5892823      0.6199300     -0.5512744      1.5172418
+        2                     7      0.6427529      0.6707234     -0.5569300      1.4606864
+        3                    12     -0.9151146      0.7196415     -1.8534641      0.2009133
+        -----------------------------------------------------------------------------------
+
+                                             Analysis Variable : FREQUENCY
+
+        CLUSTER           N Obs           Mean        Std Dev        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        1                    11      0.0165220      1.0693992     -1.4259736      1.7195564
+        2                     7     -0.8867399      0.7416439     -1.5657749      0.3215431
+        3                    12      0.5021198      0.7218028     -0.6570663      1.4399537
+        -----------------------------------------------------------------------------------
+
+                                       Analysis Variable : DAYSSINCELASTPURCHASE
+
+        CLUSTER           N Obs           Mean        Std Dev        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        1                    11      0.7799424      0.4899349     -0.0467605      1.4699784
+        2                     7     -1.2699165      0.3466226     -1.7287994     -0.7548699
+        3                    12      0.0258374      0.8469473     -1.1189766      1.2912757
+        -----------------------------------------------------------------------------------
+

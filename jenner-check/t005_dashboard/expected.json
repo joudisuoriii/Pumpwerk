@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-16T07:15:00Z",
+  "_captured_run_id": "r_44a5bd89ff494ff7b6789d4cc9223df9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.customers_clean (14 rows, 7 columns).",
+    "NOTE: Table dashboard created.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg",
+    "NOTE: PROC SGPANEL output written to: ./ods_output/sgpanel.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_heatmap",
+  "source_file": "sas_full_code.sas",
+  "source_blob_sha": "994a4b3313fb052c38ef68673d64fdd6f6b81817",
+  "source_commit": "b732150bff91c97ef3021c4fd3ccadcd0b7c7ce4",
+  "notes": "Both cleaning DATA steps + the daily-summary and heatmap-join PROC SQL + both PROC SGPLOT heatmap calls, copied unmodified from sas_full_code.sas. PROC IMPORT from two absolute xlsx paths replaced with 15 inline DATALINES rows each, built from the repo's own sales.xlsx / production.xlsx values; production timestamps shifted by one day so the LEFT JOIN on Date=SaleDate has overlapping keys to work with at this sample size."
+}

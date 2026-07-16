@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_production_outliers",
+  "source_file": "sas_full_code.sas",
+  "source_blob_sha": "994a4b3313fb052c38ef68673d64fdd6f6b81817",
+  "source_commit": "b732150bff91c97ef3021c4fd3ccadcd0b7c7ce4",
+  "notes": "Production cleaning DATA step (comma-decimal translate() + anydtdtm parse + MachineGroup feature engineering) plus the z-score outlier-flag DATA step and PROC MEANS/PROC FREQ, copied unmodified from sas_full_code.sas. PROC IMPORT from an absolute xlsx path replaced with 20 inline DATALINES rows built from the repo's own production.xlsx values (comma-decimal RuntimeHours, dd.mm.yyyy:hh:mm timestamps), with two rows' Output values pushed high so the |z|>3 outlier flag has something real to catch."
+}
