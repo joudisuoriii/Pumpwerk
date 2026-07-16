@@ -1,0 +1,9 @@
+                                            Outlier Summary (Output > 3 STD)
+
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+outlier_flag    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                      19     95.00           19        95.00
+1                       1      5.00           20       100.00

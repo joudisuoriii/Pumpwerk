@@ -1,0 +1,14 @@
+PROC SGPANEL Output
+Data: dashboard
+
+Variables: Region, TotalRevenue, AvgOutput, AvgUptime, AvgCustomerSpend
+
+    Region  TotalRevenue   AvgOutput   AvgUptime  AvgCustomerSpend
+----------  ------------  ----------  ----------  ----------------
+      East          4482           .           .              2435
+     North           952           .           .              2126
+     South          2661           .           .            3074.5
+      West          2075           .           .              1762
+
+TotalRevenue: N=4, Min=952.0000, Max=4482.0000, Mean=2542.5000, Sum=10170.0000
+AvgCustomerSpend: N=4, Min=1762.0000, Max=3074.5000, Mean=2349.3750, Sum=9397.5000

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_daily_sales_summary",
+  "source_file": "sas_full_code.sas",
+  "source_blob_sha": "994a4b3313fb052c38ef68673d64fdd6f6b81817",
+  "source_commit": "b732150bff91c97ef3021c4fd3ccadcd0b7c7ce4",
+  "notes": "Sales cleaning DATA step + daily-summary PROC SQL, copied unmodified from sas_full_code.sas. The original PROC IMPORT from an absolute local xlsx path was replaced with 20 inline DATALINES rows drawn from the repo's own sales.xlsx values (dates written as text to match the script's own yymmdd10. parse)."
+}

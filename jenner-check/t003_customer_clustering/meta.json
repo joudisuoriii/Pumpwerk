@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_customer_clustering",
+  "source_file": "sas_full_code.sas",
+  "source_blob_sha": "994a4b3313fb052c38ef68673d64fdd6f6b81817",
+  "source_commit": "b732150bff91c97ef3021c4fd3ccadcd0b7c7ce4",
+  "notes": "Customer cleaning DATA step + PROC STANDARD + PROC FASTCLUS + PROC MEANS, from sas_full_code.sas. PROC IMPORT from an absolute xlsx path replaced with 30 inline DATALINES rows built from the repo's own customers.xlsx values (dd.mm.yyyy dates matching the script's own ddmmyy10. parse). The upstream PROC FASTCLUS statement omits the semicolon SAS requires before a VAR statement (`... seed=12345 var TotalSpend ...; run;`), which SAS 9.4 rejects (VAR is its own statement, not a PROC-statement option per the FASTCLUS Procedure syntax in the SAS 9.4 Procedures Guide) -- split into the two statements SAS expects, options and variable list unchanged, so the clustering logic itself runs unmodified."
+}

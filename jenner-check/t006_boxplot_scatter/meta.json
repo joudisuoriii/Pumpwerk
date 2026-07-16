@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_boxplot_scatter",
+  "source_file": "sas_full_code.sas",
+  "source_blob_sha": "994a4b3313fb052c38ef68673d64fdd6f6b81817",
+  "source_commit": "b732150bff91c97ef3021c4fd3ccadcd0b7c7ce4",
+  "notes": "Production/customers cleaning + outlier-flag DATA steps, the segment-spend PROC SQL + PROC SGPLOT vbar, the PROC SGPLOT vbox boxplot, and the PROC SGPLOT scatter, copied unmodified from sas_full_code.sas. PROC IMPORT from two absolute xlsx paths replaced with inline DATALINES built from the repo's own production.xlsx / customers.xlsx values; two production rows' Output pushed high (as in t002) so the boxplot has both outlier_flag=0/1 groups to compare."
+}
