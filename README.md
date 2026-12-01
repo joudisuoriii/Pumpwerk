@@ -1,53 +1,53 @@
 # Sales & Production Analysis Dashboard
 
-Dieses Repository enthält SAS-Codes und Excel-Daten zur Analyse von Verkaufs- und Produktionsdaten. Ziel ist es, tägliche Verkaufszusammenfassungen, Heatmaps, Outlier-Analysen und Kundensegmentierungen zu erstellen und visualisieren.
+This repository contains SAS code and Excel data for analyzing sales and production data. The goal is to create and visualize daily sales summaries, heatmaps, outlier analyses and customer segmentations.
 
-## Projektinhalt
+## Project Contents
 
-- **Excel-Dateien**:
-  - `sales.xlsx` –  Verkaufsdaten
-  - `production.xlsx` –  Produktionsdaten
-  - `customers.xlsx` –  Kundendaten
+**Excel files:**
+- `sales.xlsx` – sales data
+- `production.xlsx` – production data
+- `customers.xlsx` – customer data
 
-- **SAS-Codes**:
-  - `daily_sales_summary.sas` – Erstellung täglicher Verkaufsübersichten
-  - `heatmap_visualization.sas` – Erstellung von Heatmaps für Revenue & Uptime
-  - `dashboard.sas` – Dashboard Visualisierungen nach Region
-  - `outlier_detection.sas` – Erkennung von Produktions-Outliers
-  - `customer_clustering.sas` – Kundensegmentierung und Clusteranalyse
-  - `segment_spend.sas` – Segmentanalyse der Kundenausgaben
-  - `visualizations.sas` – Boxplots und Scatterplots
+**SAS code:**
+- `daily_sales_summary.sas` – daily sales summaries
+- `heatmap_visualization.sas` – heatmaps for revenue and uptime
+- `dashboard.sas` – dashboard visualizations by region
+- `outlier_detection.sas` – detection of production outliers
+- `customer_clustering.sas` – customer segmentation and cluster analysis
+- `segment_spend.sas` – analysis of customer spend by segment
+- `visualizations.sas` – boxplots and scatterplots
 
-## Funktionsweise
+## How It Works
 
-1. **Datenbereinigung**: Rohdaten aus Excel werden bereinigt und konsistent formatiert (Datum, Zahlen, Flags).  
-2. **Zusammenfassung**: Tägliche Verkaufszahlen und aggregierte Produktionsdaten werden zusammengeführt.  
-3. **Heatmaps**: Visualisierung von Total Revenue und Average Uptime pro Region und Machine Group.  
-4. **Dashboard**: Balkendiagramme für Total Revenue, Avg Output, Avg Uptime und Avg Customer Spend nach Region.  
-5. **Outlier Detection**: Identifikation von Extremwerten in Produktionsdaten (Z-Score > 3).  
-6. **Customer Clustering**: Standardisierung der Kundendaten und Clusteranalyse (3 Gruppen).  
-7. **Segment Visuals**: Darstellung der durchschnittlichen Ausgaben pro Kundensegment.  
-8. **Weitere Visualisierungen**: Boxplots und Scatterplots für Datenanalyse.
+1. **Data cleaning:** Raw data from Excel is cleaned and consistently formatted (dates, numbers, flags).
+2. **Summary:** Daily sales figures and aggregated production data are merged.
+3. **Heatmaps:** Visualization of total revenue and average uptime per region and machine group.
+4. **Dashboard:** Bar charts for total revenue, average output, average uptime and average customer spend by region.
+5. **Outlier detection:** Identification of extreme values in production data (z-score > 3).
+6. **Customer clustering:** Standardization of customer data and cluster analysis (3 groups).
+7. **Segment visuals:** Average spend per customer segment.
+8. **Further visualizations:** Boxplots and scatterplots for data analysis.
 
-## Voraussetzungen
+## Requirements
 
-- SAS 9.4 oder höher  
-- Excel-Dateien müssen im `xlsx`-Format vorliegen  
-- Alle Tabellen müssen in SAS importiert werden, bevor die Analysen laufen
+- SAS 9.4 or higher
+- Excel files must be in `.xlsx` format
+- All tables must be imported into SAS before the analyses run
 
-## Nutzung
+## Usage
 
-1. Excel-Dateien ins SAS-Projekt laden (`libname` oder `PROC IMPORT`).  
-2. SAS-Code in folgender Reihenfolge ausführen:  
-   1. `daily_sales_summary.sas`  
-   2. `heatmap_visualization.sas`  
-   3. `dashboard.sas`  
-   4. `outlier_detection.sas`  
-   5. `customer_clustering.sas`  
-   6. `segment_spend.sas`  
-   7. `visualizations.sas`  
-3. Ergebnisse und Grafiken werden in SAS Output generiert.  
+1. Load the Excel files into the SAS project (`libname` or `PROC IMPORT`).
+2. Run the SAS code in this order:
+   1. `daily_sales_summary.sas`
+   2. `heatmap_visualization.sas`
+   3. `dashboard.sas`
+   4. `outlier_detection.sas`
+   5. `customer_clustering.sas`
+   6. `segment_spend.sas`
+   7. `visualizations.sas`
+3. Results and charts are generated in the SAS output.
 
-## Autorin
+## Author
 
-- Joudi – Studentin Wirtschaftsinformatik, Datenanalyse & Visualisierung
+Joudi – Business Informatics student, data analysis & visualization
